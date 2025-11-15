@@ -1,0 +1,43 @@
+# --- Python / build artefacts ---
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.pyo
+
+# venv
+.extendedmosaicperm_venv/
+
+# packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+notebooks/experiments_results/
+notebooks/*.ipynb~
+*.nbconvert.ipynb
+
+# Sphinx docs build
+docs/_build/
+
+# macOS śmieci
+.DS_Store
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# mypy / ruff / cache
+.mypy_cache/
+.ruff_cache/
+
+# pip-tools etc
+*.log
